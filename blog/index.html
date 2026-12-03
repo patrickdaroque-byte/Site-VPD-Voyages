@@ -21,7 +21,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--acc
 .wrap{width:min(1180px,calc(100% - 48px));margin:auto}
 .header{background:rgba(250,249,246,.98);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand-logo{display:block;width:205px;height:68px;object-fit:contain}
+.brand-logo{display:block;width:205px;height:68px;object-fit:contain;filter:url(#logo-ink);background:transparent}
 .nav{display:flex;align-items:center;gap:14px}
 .nav a{text-decoration:none;font-size:.82rem;font-weight:550;white-space:nowrap}
 .nav a:hover{color:var(--accent)}
@@ -40,7 +40,6 @@ h1,h2,h3{line-height:1.16}
 h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400}
 h1{font-size:clamp(2.6rem,5vw,4.6rem);letter-spacing:-.04em;max-width:950px;margin:0 0 22px}
 .intro{font-size:1.2rem;line-height:1.6;color:var(--muted);max-width:850px;margin:0}
-.article-meta{font-size:.8rem;color:var(--muted);margin-top:24px}
 .posts{display:grid;gap:32px;padding:54px 0 70px}
 .post-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px 36px;transition:border-color .2s,box-shadow .2s}
 .post-card:hover{border-color:#c5d0cc;box-shadow:0 8px 24px rgba(23,52,71,.06)}
@@ -80,6 +79,8 @@ h1{font-size:clamp(2.6rem,5vw,4.6rem);letter-spacing:-.04em;max-width:950px;marg
 </style>
 </head>
 <body>
+
+<svg aria-hidden="true" height="0" style="position:absolute;pointer-events:none" width="0" xmlns="http://www.w3.org/2000/svg"><defs><filter color-interpolation-filters="sRGB" height="102%" id="logo-ink" width="102%" x="-1%" y="-1%"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.063 3.576 .361 0 -3.5"></feColorMatrix><feComponentTransfer><feFuncA amplitude="1" exponent="0.8" offset="0" type="gamma"></feFuncA></feComponentTransfer></filter></defs></svg>
 
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="header"><div class="wrap header-inner">

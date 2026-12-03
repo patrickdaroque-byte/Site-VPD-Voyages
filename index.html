@@ -184,36 +184,59 @@ if (MAINTENANCE) { window.location.replace("maintenance.html"); }
 
 /* ===== Patate Le journal ===== */
 .journal-potato{
-  background:#edf1ed;
-  border-radius:28px;
-  padding:52px 48px;
+  background:linear-gradient(145deg, #f7f3ee 0%, #efe8df 100%);
+  border-radius:32px;
+  padding:56px 48px 52px;
   text-align:center;
   margin:10px 0 20px;
-  border:1px solid #d5ddd8;
+  border:1.5px solid #e2d8cc;
+  box-shadow:0 12px 32px rgba(23,52,71,.08), 0 2px 6px rgba(23,52,71,.04);
+  position:relative;
+  overflow:hidden;
 }
-.journal-potato .eyebrow{margin-bottom:14px}
+.journal-potato::before{
+  content:"";
+  position:absolute;
+  top:-40px;right:-40px;
+  width:160px;height:160px;
+  border-radius:50%;
+  background:rgba(184,81,50,.08);
+  pointer-events:none;
+}
+.journal-potato .eyebrow{
+  margin-bottom:14px;
+  color:var(--accent);
+  letter-spacing:.12em;
+}
 .journal-potato h2{
-  font-size:clamp(1.9rem,3vw,2.6rem);
-  margin:0 0 14px;
-  max-width:620px;
+  font-size:clamp(2rem,3.2vw,2.75rem);
+  margin:0 0 16px;
+  max-width:640px;
   margin-left:auto;
   margin-right:auto;
+  letter-spacing:-.03em;
 }
 .journal-potato p{
   color:var(--muted);
-  font-size:1.08rem;
-  max-width:520px;
-  margin:0 auto 28px;
+  font-size:1.1rem;
+  max-width:480px;
+  margin:0 auto 30px;
   line-height:1.55;
 }
 .journal-potato .button{
-  min-height:54px;
-  padding:14px 28px;
-  font-size:1.05rem;
+  min-height:56px;
+  padding:15px 32px;
+  font-size:1.08rem;
+  box-shadow:0 4px 14px rgba(184,81,50,.25);
+}
+.journal-potato .button:hover{
+  background:#963e25;
+  box-shadow:0 6px 18px rgba(184,81,50,.32);
 }
 @media(max-width:780px){
-  .journal-potato{padding:38px 24px;border-radius:22px}
-  .journal-potato h2{font-size:clamp(1.7rem,6vw,2.1rem)}
+  .journal-potato{padding:42px 26px 38px;border-radius:24px}
+  .journal-potato h2{font-size:clamp(1.75rem,6.5vw,2.2rem)}
+  .journal-potato::before{width:110px;height:110px;top:-30px;right:-30px}
 }
 </style>
 </head>
