@@ -58,6 +58,13 @@
   <url><loc>https://vpdvoyages.com/programmes/tango-therapie/programme.html</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://vpdvoyages.com/programmes/salvador-traditionnel/programme.html</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
 
+  <!-- BLOG : PAGE D'INDEX ET ARTICLES -->
+  <url><loc>https://vpdvoyages.com/blog/index.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vpdvoyages.com/blog/voyage-autour-du-tango-argentin.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vpdvoyages.com/blog/voyager-solo-petit-groupe.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vpdvoyages.com/blog/espagne-voies-vertes.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vpdvoyages.com/blog/cuba-autrement.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
   <!-- PAGES LÉGALES -->
   <url><loc>https://vpdvoyages.com/mentions-legales.html</loc><lastmod>2026-11-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://vpdvoyages.com/cgv.html</loc><lastmod>2026-11-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
