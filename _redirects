@@ -23,19 +23,18 @@
 # ==========================================
 # REDIRECTIONS 301 - ANCIENS PDF (Top 5 prioritaires)
 # ==========================================
-# Ces 5 règles pointent vers les pages exactes de vos programmes.
 /pdf_mobile/espagne_ribera_del_duero/programme   /programmes/ribera-del-duero/programme.html  301!
 /PDF/Colombie_Festival_Tango_Medellin.pdf       /programmes/passion-tango-medellin/programme.html  301!
-/PDF/Espagne_Matarraña.pdf                      /programmes/matarrena/programme.html  301!
+
+# CORRECTION ICI : Le * absorbe le problème du "ñ"
+/PDF/Espagne_Matarra*                           /programmes/matarrena/programme.html  301!
+
 /PDF/Rio_de_la_Plata_Berceau_du_Tango.pdf       /programmes/rio-de-la-plata/programme.html  301!
 /pdf_mobile/cuba_festival_tango/programme       /programmes/cuba-tango/programme.html  301!
 
 # ==========================================
 # REDIRECTIONS 301 - SOLUTION "TAPIS" (Tous les autres PDF)
 # ==========================================
-# Le symbole * attrape tout ce qui commence par /PDF/ ou /pdf_mobile/
-# et le redirige vers la page destination globale correspondante.
-
 # Espagne
 /PDF/Espagne*        /espagne.html  301
 /pdf_mobile/espagne* /espagne.html  301
@@ -58,9 +57,6 @@
 # ==========================================
 # MODE MAINTENANCE (désactivé)
 # ==========================================
-# Pour ACTIVER : supprime le # ci-dessous
-# Pour DÉSACTIVER : ajoute un # ci-dessous
-
 # /* /maintenance.html 302
 
 /maintenance.html /maintenance.html 200
