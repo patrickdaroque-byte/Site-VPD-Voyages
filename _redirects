@@ -21,6 +21,41 @@
 /programmes/*/programme    /programmes/:splat/programme.html  301!
 
 # ==========================================
+# REDIRECTIONS 301 - ANCIENS PDF (Top 5 prioritaires)
+# ==========================================
+# Ces 5 règles pointent vers les pages exactes de vos programmes.
+/pdf_mobile/espagne_ribera_del_duero/programme   /programmes/ribera-del-duero/programme.html  301!
+/PDF/Colombie_Festival_Tango_Medellin.pdf       /programmes/passion-tango-medellin/programme.html  301!
+/PDF/Espagne_Matarraña.pdf                      /programmes/matarrena/programme.html  301!
+/PDF/Rio_de_la_Plata_Berceau_du_Tango.pdf       /programmes/rio-de-la-plata/programme.html  301!
+/pdf_mobile/cuba_festival_tango/programme       /programmes/cuba-tango/programme.html  301!
+
+# ==========================================
+# REDIRECTIONS 301 - SOLUTION "TAPIS" (Tous les autres PDF)
+# ==========================================
+# Le symbole * attrape tout ce qui commence par /PDF/ ou /pdf_mobile/
+# et le redirige vers la page destination globale correspondante.
+
+# Espagne
+/PDF/Espagne*        /espagne.html  301
+/pdf_mobile/espagne* /espagne.html  301
+
+# Argentine
+/PDF/Argentine*      /argentine.html  301
+/pdf_mobile/argentine* /argentine.html  301
+
+# Cuba
+/PDF/Cuba*           /cuba.html  301
+/pdf_mobile/cuba*    /cuba.html  301
+
+# Colombie
+/PDF/Colombie*       /colombie.html  301
+/pdf_mobile/colombie* /colombie.html  301
+
+# Ancien lecteur de PDF (sécurité pour les liens de présentation)
+/presentation/*      /index.html  301
+
+# ==========================================
 # MODE MAINTENANCE (désactivé)
 # ==========================================
 # Pour ACTIVER : supprime le # ci-dessous
